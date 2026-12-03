@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class day93 {
     static void cetak(String teks, int jumlah) {
-        for (int i = 0; i <= jumlah; i++) {
+        for (int i = 1; i <= jumlah; i++) {
             System.out.println(i + ". " + teks);
         }
 }
